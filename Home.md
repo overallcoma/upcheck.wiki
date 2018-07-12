@@ -17,6 +17,7 @@ To run UpCheck you need a few things
 
 
 I'd recommend you start up the client, validate it all works, and then create the server.
+
 I suck at Python, so you have been warned.
 
 ## Installation - Client
