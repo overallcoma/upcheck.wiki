@@ -24,9 +24,11 @@ I suck at Python, so you have been warned.
 Clone the upcheck repository
 
 Go to /upcheck/upcheck-server:
+
 `cd ./upcheck/upcheck-client`
 
-Build the Container
+Build the Container:
+
 `docker build -t upcheck-client .`
 
 Make a volume for upcheck to store the database:
@@ -34,6 +36,7 @@ Make a volume for upcheck to store the database:
 `docker volume create upcheckdb`
 
 Launch the Container
+
 `docker run -d --name="upcheck" \
 -e UPCHECK_DB_LOCATION=/upcheckdb/upcheck.db` \
 upcheck-client
