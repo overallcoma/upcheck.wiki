@@ -38,7 +38,9 @@ Make a volume for upcheck to store the database:
 Launch the Container
 
 `docker run -d --name="upcheck" \
+
 -e UPCHECK_DB_LOCATION=/upcheckdb/upcheck.db` \
+
 upcheck-client
 
 
@@ -47,9 +49,11 @@ upcheck-client
 Clone the upcheck repository
 
 Go to /upcheck/upcheck-server:
+
 `cd ./upcheck/upcheck-server`
 
-Build the Container
+Build the Container:
+
 `docker build -t upcheck .`
 
 Make a volume for upcheck to store the database:
@@ -58,13 +62,23 @@ Make a volume for upcheck to store the database:
 
 Launch the Container
 `docker run -d --name="upcheck" \
+
 -e UPCHECK_URLTOCHECK=http://myhomeURL.example \
+
 -e UPCHECK_TWITTER_CONSUMER_KEY=MyTwitterConsumerKey \
+
 -e UPCHECK_TWITTER_CONSUMER_SECRET=MyTwitterConsumerSecret \
+
 -e UPCHECK_TWITTER_ACCESS_TOKEN=MyTwitterAccessToken \
+
 -e UPCHECK_TWITTER_ACCESS_TOKEN_SECRET=MyTwitterAccessTokenSecret \
+
 -e UPCHECK_DB_LOCATION=/upcheckdb/upcheck.db` \
+
 -e UPCHECK_SPEEDTEST_RESULTS=http://myhomeURL.example/upcheck-speedtest.xml \
+
 -e UPCHECK_TARGET_TWITTER_ACCOUNT=@blahblahblah @blahblahblah2 \
+
 -e UPCHECK_HASHTAGS=#somehashtag #someotherhastag \
+
 upcheck
