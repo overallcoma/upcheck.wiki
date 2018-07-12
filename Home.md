@@ -6,10 +6,15 @@ UpCheck-Server resides on a cloud platform of your choosing, runs outage checks,
 
 To run UpCheck you need a few things
 1 -- A cloud platform with Docker.  I use Digital Ocean with Ubuntu, Docker, and Portainer installed.  Do what makes you happy.
+
 2 -- A docker install at home.  I still use Ubuntu, Docker, Portainer.  Use whatever works for you.
+
 3 -- Routing set up at home so your webserver is accessible to the world - check this before running the server
+
 4 - [A Twitter Account and Twitter App Keys](https://apps.twitter.com/)
+
 5 - Reasonable confidence that your own network isn't causing your network outages
+
 
 I'd recommend you start up the client, validate it all works, and then create the server.
 I suck at Python, so you have been warned.
