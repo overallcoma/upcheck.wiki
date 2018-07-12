@@ -2,6 +2,7 @@
 UpCheck is actually two parts, called "UpCheck Server" and "UpCheck Client."
 
 UpCheck-Client resides at your home, is a webserver, and runs speed-tests
+
 UpCheck-Server resides on a cloud platform of your choosing, runs outage checks, tweets, and gathers the data from UpCheck-Client.
 
 To run UpCheck you need a few things
