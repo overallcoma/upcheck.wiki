@@ -7,7 +7,7 @@ Build the Container
 
 Make a volume for upcheck to store the database:
 
-`docker volume create upcheck`
+`docker volume create upcheckdb`
 
 Launch the Container
 `docker run -d --name="upcheck" \
@@ -17,6 +17,9 @@ Launch the Container
 -e UPCHECK_TWITTER_ACCESS_TOKEN=MyTwitterAccessToken \
 -e UPCHECK_TWITTER_ACCESS_TOKEN_SECRET=MyTwitterAccessTokenSecret \
 -e UPCHECK_DB_LOCATION=/upcheckdb/upcheck.db` \
+-e UPCHECK_SPEEDTEST_RESULTS=http://myhomeURL.example/upcheck-speedtest.xml \
+-e UPCHECK_TARGET_TWITTER_ACCOUNT=@blahblahblah @blahblahblah2 \
+-e UPCHECK_HASHTAGS=#somehashtag #someotherhastag
 upcheck
 
 Docker logs will show you when it loses a connection to the target URL.
