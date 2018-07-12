@@ -38,9 +38,9 @@ Make a volume for upcheck to store the database:
 
 Launch the Container
 
-`docker run -d --name="upcheck" \
--e UPCHECK_DB_LOCATION=/upcheckdb/upcheck.db` \
-upcheck-client`
+`docker run -d --name="upcheck" \`
+`-e UPCHECK_DB_LOCATION=/upcheckdb/upcheck.db` \`
+`upcheck-client`
 
 
 ## Installation - Server
